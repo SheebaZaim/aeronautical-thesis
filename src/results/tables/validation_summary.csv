@@ -1,0 +1,5 @@
+Test_Case,Location,Peak_Pa,PLdB,Error_Pct,Status
+TC1_Input,Near-field (r/L=1),198.73,0.00,0.00,Input
+TC1_Ground,Ground,62.73,56.73,30.22,⚠️  NEEDS TUNING
+TC2_Input,ABL Top,64.99,0.00,0.00,Input
+TC2_Ground,Ground,43.19,0.00,49.19,⚠️  ACCEPTABLE
